@@ -1,3 +1,3 @@
 Welcome to the rstm wiki!
 
-$$\delta: Q \times A \rarr Q\times{A}\times{(0, \pm{1})}$$
+$$\delta : Q\times{A}\rightarrow{Q\times{A}\times\{\pm{1},0\}}$$
